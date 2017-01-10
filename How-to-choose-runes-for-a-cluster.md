@@ -1,4 +1,4 @@
-Pick a cluster.
+pick the highest winrate row from a cluster.
 only winners
 make columns based on raw stats.
 average the stats
